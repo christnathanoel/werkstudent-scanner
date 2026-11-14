@@ -1,0 +1,1 @@
+This project's name is Werkstudent Job Scanner. What it does is to collect werkstudent job postings currently in Darmstadt/Frankfurt and help me and probably other people to find jobs in the future, as well as to research the skills that has increasingly rapid demands. Current status : Work in progress.
