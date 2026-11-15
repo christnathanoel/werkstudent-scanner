@@ -1,0 +1,47 @@
+{
+  "stellenangebotsart": "ARBEIT",
+  "stellenangebotsTitel": "Studentische Aushilfe/Werkstudent (m/w/d) Informationssicherheit, Hanau",
+  "quereinstiegGeeignet": false,
+  "stellenangebotsBeschreibung": "Job mit Anziehungskraft gesucht? Sie wollen beruflich neu durchstarten? Dann kommen Sie zu uns auf die Überholspur - bei einem der führenden Hersteller für magnetische Werkstoffe!   Die VACUUMSCHMELZE (VAC) zählt mit ihren fast 4.000 Mitarbeitern seit mehr als 100 Jahren zu den weltweit führenden und innovativsten Unternehmen bei der Entwicklung von hochwertigen magnetischen Werkstoffen. Unsere Produkte finden Sie in der Formel 1, Luftfahrt, Automobilindustrie und nicht zuletzt in der Energiewirtschaft bei Industrieanwendungen.   Werden Sie Teil der VAC-Familie und gestalten Sie gemeinsam mit uns die Zukunft innovativer Technologien.   Für unsere Informationssicherheit des Bereiches Information Technology suchen wir befristet für 12 Monate eine Studentische Aushilfe/Werkstudent (m/w/d)*.   DAS SIND IHRE AUFGABEN: Sie gestalten das Information Security Management Systems (ISMS) durch kontinuierliche Pflege, Weiterentwicklung und Dokumentation mit. Bei der Nachverfolgung von KVP-Maßnahmen und Sicherheitsoptimierungen unterstützen Sie aktiv. Sie unterstützen bei der Erfassung und Umsetzung von Anforderungen aus dem NIST und TISAX Standard. Sie begleiten Maßnahmen zur Erfüllung standortspezifischer Vorgaben in Hanau. Für interne und externe Audits bereiten Sie Nachweise und Dokumente sorgfältig vor. Die Erstellung, Aktualisierung und Formatierung von Informationssicherheitsrichtlinien und Arbeitsanweisungen wird von Ihnen unterstützt. Zur Steigerung der Cyber Security Awareness im Unternehmen wirken Sie an der Konzeption und Aufbereitung von Schulungsunterlagen mit. DAS BRINGEN SIE MIT: Sie sind immatrikulierter Student, idealweise mit Schwerpunk Informatik, Cyber Security oder vergleichbar. Informationssicherheit und IT-Prozesse wecken Ihr Interesse. Sie arbeiten selbstständig, zuverlässig und strukturiert. Eine ausgeprägte Kommunikationsfähigkeit, das Arbeiten im Team und Freude am Umgang mit Menschen sind für Sie eine Selbstverständlichkeit. Sie verfügen über gute Deutsch- und Englischkenntnisse in Wort und Schrift. Sie möchten während Ihres Studiums bis zu 20 Stunden pro Woche arbeiten. DAS ERWARTET SIE: Tarifgebundene Vergütung nach IG Metall Hessen  Vergünstigte Verpflegung in unserer Kantine und kostenlose Parkmöglichkeiten Zahlreiche Gesundheits- und Sportangebote, darunter ein Fitnessraum Betriebsärztliche Betreuung, die dich auch bei persönlichen Gesundheitsthemen unterstützt  Persönliche Arbeitsatmosphäre mit direktem Austausch in der VAC-Familie Attraktive Vergünstigungen durch Corporate Benefits und Möglichkeit zum JobRad-Leasing Sie wollen mit uns auf die Überholspur? Dann freuen wir uns auf Ihre aussagekräftige Bewerbung über unser Online Bewerbungsformular.   Besuchen Sie uns auf unserer Homepage unter www.vac-karriere.de.   *Aus Gründen der besseren Lesbarkeit wird auf die gleichzeitige Verwendung der Sprachformen männlich, weiblich und divers (m/w/d) verzichtet. Sämtliche Personen- bzw. Berufsbezeichnungen gelten gleichermaßen für alle Geschlechter.     Wir freuen uns über Direktbewerbungen und bitten Personalvermittler von einer Kontaktaufnahme abzusehen.",
+  "arbeitszeitSchichtNachtWochenende": false,
+  "arbeitszeitTeilzeitAbend": false,
+  "arbeitszeitTeilzeitNachmittag": true,
+  "arbeitszeitTeilzeitVormittag": true,
+  "arbeitszeitTeilzeitFlexibel": false,
+  "arbeitszeitVollzeit": false,
+  "eintrittszeitraum": {
+    "von": "2026-11-10"
+  },
+  "verguetungsangabe": "KEINE_ANGABEN",
+  "vertragsdauer": "UNBEFRISTET",
+  "istGeringfuegigeBeschaeftigung": false,
+  "istBehinderungGefordert": false,
+  "stellenlokationen": [
+    {
+      "adresse": {
+        "strasse": "Grüner Weg 37",
+        "plz": "63450",
+        "ort": "Hanau",
+        "region": "HESSEN",
+        "land": "DEUTSCHLAND"
+      },
+      "breite": 50.129919,
+      "laenge": 8.9293005
+    }
+  ],
+  "homeofficemoeglich": false,
+  "istPrivateArbeitsvermittlung": false,
+  "istArbeitnehmerUeberlassung": false,
+  "veroeffentlichungszeitraum": {
+    "von": "2026-09-14"
+  },
+  "datumErsteVeroeffentlichung": "2026-09-14",
+  "aenderungsdatum": "2026-11-10T12:31:37.710",
+  "externeURL": "https://www.finest-jobs.com/stellenanzeige/Studentische-Aushilfe-Werkstudent-D-Informationssi-1312285?cp=BA",
+  "istBetreut": false,
+  "hauptberuf": "Bürokaufmann/-frau",
+  "firma": "VACUUMSCHMELZE GmbH & Co. KG",
+  "allianzpartnerUrl": "www.finest-jobs.com",
+  "allianzpartnerName": "finest-jobs.com",
+  "referenznummer": "12811-2332822-S"
+}

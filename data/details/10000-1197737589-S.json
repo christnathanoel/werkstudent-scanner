@@ -1,0 +1,48 @@
+{
+  "stellenangebotsart": "ARBEIT",
+  "stellenangebotsTitel": "Werkstudent (m/w/d) Finanzen / Controlling",
+  "quereinstiegGeeignet": false,
+  "stellenangebotsBeschreibung": "W E R K S T U D E N T (m/w/d) Buchhaltung / Controlling \nTeilzeit / ab sofort\n\nDie Perrin GmbH in Nidderau bei Frankfurt am Main ist mit ihrer mehr als einhundertjährigen Firmengeschichte die Europazentrale der japanischen Kitz Gruppe als weltweitführenden Anbieter von Industriearmaturen. Die Perrin GmbH ist ein Entwickler und Hersteller von Sonderkugelhähnen. Die Armaturen werden weltweit schwerpunktmäßig in der chemischen und petrochemischen Industrie eingesetzt. Neben Standardausführungen bietet die Perrin GmbH vor allem kundenspezifische Lösungen für anspruchsvolle Anwendungen.\n\nINHALT\n\n•\tUnterstützung Monatsabschluss\n•\tErstellung einfacher Finanzauswertungen in Excel\n•\tUnterstützung in der Kreditoren- und Debitorenbuchhaltung\n•\tAllgemeine Bürotätigkeiten\n•\tReporting-/ Controlling-Aufgaben\n•\tUnterstützung der Aufbereitung von Plausibilitätschecks und Abweichungsanalysen\n•\tAufbereitung von Präsentationen, Berichten und Daten\n\nDAS SOLLTE MITGEBRACHT WERDEN\n\n•\tOrdentliche Immatrikulierung in einem relevanten Studiengang\n•\tGutes Zahlenverständnis\n•\tErste praktische Erfahrungen im Bereich Buchhaltung / Controlling sind ein Plus\n•\tSicherheit im Umgang mit Microsoft Office, insbesondere Excel\n•\tArbeitsweise geprägt von Struktur und Sorgfalt\n•\tAusgeprägte Teamfähigkeit, ausgezeichnete Organisationsfähigkeiten und Eigeninitiative\n\nWORAUF SIE SICH FREUEN KÖNNEN\n \n•\tEinblicke in verschiedene Unternehmensbereiche\n•\tBerufsorientierte Anwendung des im Studium erlernten Wissens\n•\tFlache Hierarchien, Zusammenarbeit auf Augenhöhe und kurze Entscheidungswege\n•\tKooperationsmöglichkeiten bei Bachelor- oder Masterarbeiten\n•\tViele spannende Themen und Abwechslung im Alltag \n•\tFamiliäres Miteinander\n•\tStabile wirtschaftliche Unternehmenssituation\n•\tGleitzeitregelung\n•\tEigener Arbeitsplatz\n•\tLaptop\n•\tFirmenevents\n•\tKFZ – Stellplatz auf dem Betriebsgelände\n•\tAnbindung an öffentliche Verkehrsmittel\n\nLOS GEHT`S MIT DER BEWERBUNG AN\n\nPerrin GmbH, Personalabteilung, Siemensstraße 1, 61130 Nidderau, bewerbung@perrin.de.\n\nBei Fragen wenden Sie sich gerne an Frau Ende unter +49 6187 928 227 oder an die angegebenen Emailadresse.",
+  "arbeitszeitSchichtNachtWochenende": false,
+  "arbeitszeitTeilzeitAbend": false,
+  "arbeitszeitTeilzeitNachmittag": true,
+  "arbeitszeitTeilzeitVormittag": true,
+  "arbeitszeitTeilzeitFlexibel": false,
+  "arbeitszeitVollzeit": false,
+  "eintrittszeitraum": {
+    "von": "2024-03-08"
+  },
+  "verguetungsangabe": "KEINE_ANGABEN",
+  "vertragsdauer": "UNBEFRISTET",
+  "istGeringfuegigeBeschaeftigung": false,
+  "istBehinderungGefordert": false,
+  "stellenlokationen": [
+    {
+      "adresse": {
+        "strasse": "Siemensstr.",
+        "hausnummer": "1",
+        "plz": "61130",
+        "ort": "Nidderau, Hessen",
+        "ortsteil": "Heldenbergen",
+        "region": "HESSEN",
+        "land": "DEUTSCHLAND"
+      },
+      "breite": 50.2415193,
+      "laenge": 8.869172
+    }
+  ],
+  "istPrivateArbeitsvermittlung": false,
+  "istArbeitnehmerUeberlassung": false,
+  "veroeffentlichungszeitraum": {
+    "von": "2024-02-01"
+  },
+  "datumErsteVeroeffentlichung": "2024-02-01",
+  "aenderungsdatum": "2025-07-19T21:19:03.000",
+  "istBetreut": false,
+  "hauptberuf": "Betriebswirt/in (Fachschule) - Rechnungswesen/Bachelor Professional in Wirtschaft",
+  "firma": "Perrin GmbH",
+  "arbeitgeberKundennummerHash": "VJf6I712Ghsa0XGWQZVh4cURj5cmFiRVVUKxFnU5t-Q=",
+  "allianzpartnerUrl": "http://www.arbeitsagentur.de",
+  "allianzpartnerName": "arbeitsagentur.de",
+  "referenznummer": "10000-1197737589-S"
+}

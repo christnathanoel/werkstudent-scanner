@@ -1,0 +1,49 @@
+{
+  "stellenangebotsart": "ARBEIT",
+  "stellenangebotsTitel": "Werkstudent im kaufmännischen Bereich (m/w/d)",
+  "quereinstiegGeeignet": false,
+  "stellenangebotsBeschreibung": "Auf Anspruch gebaut.\n\n# Werkstudent im kaufmännischen Bereich (m/w/d) in Mörfelden-Walldorf \n\nArbeiten bei der Schnorpfeil Rhein-Main GmbH &amp; Co. KG ist eine Herausforderung mit Perspektive. Wir gehören zu einer mittelständischen Firmengruppe mit über 1.000 Mitarbeitenden und haben uns auf Flugverkehrsflächen, Bahn- und Infrastrukturbau spezialisiert. Unseren Kunden bieten wir erstklassige Bauleistungen – dafür sind wir mit hochqualifiziertem Personal, einem modernen Gerätepark, eigenen Steinbruchbetrieben, Asphaltmischanlagen und Verkehrssicherungssystemen hervorragend aufgestellt.\n\nWir haben viel vor. Du auch? Dann verstärke unser Team ab sofort als Werkstudent für die Kalkulation und den technischen Einkauf (m/w/d).\n\n# Das erwartet Dich bei uns:\n\n- Du wirst aktiver Teil der Kalkulationsabteilung und übernimmst ingenieurtechnische Aufgaben in der Angebotsphase für komplexe Infrastrukturprojekte\n- Du unterstützt uns im Bereich der Projektbearbeitung vor Angebotsabgabe\n- Du analysierst Angebotsunterlagen und wertest Planunterlagen aus\n- Du erstellst Material- und Nachunternehmerpreisanfragen und wertest diese technisch aus\n\n# Das braucht es:\n\n- Du studierst Bauingenieurwesen oder einen verwandten Studiengang mind. im 4. Semester\n- Du besitzt eine Affinität zum digitalen und logischen Arbeiten und hast ein prozesstechnisches Denken\n- MS-Office sowie AVA-Programme (iTWO wünschenswert aber kein MUSS) sind dir nicht fremd\n- Du arbeitest konzentriert, gewissenhaft, zuverlässig und exakt\n- Du bist offen, Dich in neue Themengebiete einzuarbeiten\n- Du arbeitest gern selbstständig und bist kommunikativ\n- Du hast ca. 15-20 Stunden/Woche Zeit für diese Nebentätigkeit\n\n# Das haben wir zu bieten:\n\n- Einen sicheren Arbeitsplatz für die Zeit Deines Reststudiums\n- Unternehmenskultur mit sehr gutem Klima im Betrieb und auf unseren Baustellen\n- Mitarbeit in einem Team von im Bau erfahrenen und motivierten Kollegen\n- Flexible Arbeitszeiten – flexible Einteilung der Wochenarbeitsstunden; auch Mehrarbeit während der Semesterferien möglich\n- Ein kreatives und ideenoffenes Arbeitsumfeld\n- Leistungsbezogene Vergütung\n\n# Für uns gilt:\n\nDer Anspruch des Einzelnen ist das Fundament unseres gemeinsamen Erfolgs.\n\nWenn auch Du auf Anspruch baust und über Dich hinauswachsen willst, bewirb Dich jetzt bei uns!",
+  "arbeitszeitSchichtNachtWochenende": false,
+  "arbeitszeitTeilzeitAbend": false,
+  "arbeitszeitTeilzeitNachmittag": false,
+  "arbeitszeitTeilzeitVormittag": false,
+  "arbeitszeitTeilzeitFlexibel": false,
+  "arbeitszeitVollzeit": false,
+  "eintrittszeitraum": {
+    "von": "2026-11-04"
+  },
+  "verguetungsangabe": "KEINE_ANGABEN",
+  "vertragsdauer": "UNBEFRISTET",
+  "istGeringfuegigeBeschaeftigung": false,
+  "istBehinderungGefordert": false,
+  "stellenlokationen": [
+    {
+      "adresse": {
+        "strasse": "Waldecker Straße 11",
+        "plz": "64546",
+        "ort": "Mörfelden-Walldorf",
+        "region": "HESSEN",
+        "land": "DEUTSCHLAND"
+      },
+      "breite": 49.988547,
+      "laenge": 8.5777065
+    }
+  ],
+  "homeofficemoeglich": false,
+  "istPrivateArbeitsvermittlung": false,
+  "istArbeitnehmerUeberlassung": false,
+  "veroeffentlichungszeitraum": {
+    "von": "2026-06-10"
+  },
+  "datumErsteVeroeffentlichung": "2026-06-10",
+  "aenderungsdatum": "2026-11-04T11:31:43.438",
+  "istBetreut": true,
+  "hauptberuf": "Straßenbauingenieur/in",
+  "alternativBeruf1": "Ingenieur/in - Verkehrswesen",
+  "alternativBeruf2": "Tiefbauingenieur/in",
+  "firma": "Schnorpfeil Rhein-Main GmbH & Co. KG",
+  "arbeitgeberKundennummerHash": "OBbfnGpwsdnF1QsiywCMC11xxkoxnc9yR2bne89I4Ko=",
+  "allianzpartnerUrl": "www.schnorpfeil.eu",
+  "allianzpartnerName": "Heinz Schnorpfeil Bau GmbH",
+  "referenznummer": "13529-k13112.372-S"
+}

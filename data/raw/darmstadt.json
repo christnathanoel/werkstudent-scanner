@@ -1,0 +1,1044 @@
+[
+  {
+    "stellenangebotsart": "ARBEIT",
+    "stellenangebotsTitel": "Werkstudent (m/w/d)",
+    "quereinstiegGeeignet": false,
+    "arbeitszeitSchichtNachtWochenende": false,
+    "arbeitszeitTeilzeitAbend": true,
+    "arbeitszeitTeilzeitNachmittag": true,
+    "arbeitszeitTeilzeitVormittag": true,
+    "arbeitszeitTeilzeitFlexibel": false,
+    "arbeitszeitVollzeit": false,
+    "eintrittszeitraum": {
+      "von": "2026-10-18"
+    },
+    "verguetungsangabe": "KEINE_ANGABEN",
+    "vertragsdauer": "UNBEFRISTET",
+    "istGeringfuegigeBeschaeftigung": false,
+    "stellenlokationen": [
+      {
+        "adresse": {
+          "plz": "64283",
+          "ort": "Darmstadt",
+          "region": "HESSEN",
+          "land": "DEUTSCHLAND"
+        },
+        "breite": 49.8707487,
+        "laenge": 8.6524602
+      }
+    ],
+    "homeofficemoeglich": false,
+    "veroeffentlichungszeitraum": {
+      "von": "2026-06-24"
+    },
+    "datumErsteVeroeffentlichung": "2026-06-24",
+    "aenderungsdatum": "2026-10-17T12:30:53.443",
+    "externeURL": "https://deutschland-stellenmarkt.de/job_show.php?id=bfa$bfa_11112-13279-1780510-0-S",
+    "hauptberuf": "Personaldienstleistungskaufmann/-frau",
+    "alternativBeruf1": "Vertriebsassistent/in",
+    "firma": "Randstad Deutschland GmbH & Co. KG",
+    "referenznummer": "11112-13279-1780510-0-S",
+    "entfernung": 0,
+    "alleBerufe": [
+      "Personaldienstleistungskaufmann/-frau",
+      "Vertriebsassistent/in"
+    ]
+  },
+  {
+    "stellenangebotsart": "ARBEIT",
+    "stellenangebotsTitel": "Werkstudent (m/w/d)",
+    "quereinstiegGeeignet": false,
+    "arbeitszeitSchichtNachtWochenende": false,
+    "arbeitszeitTeilzeitAbend": true,
+    "arbeitszeitTeilzeitNachmittag": true,
+    "arbeitszeitTeilzeitVormittag": true,
+    "arbeitszeitTeilzeitFlexibel": false,
+    "arbeitszeitVollzeit": false,
+    "eintrittszeitraum": {
+      "von": "2026-10-18"
+    },
+    "verguetungsangabe": "KEINE_ANGABEN",
+    "vertragsdauer": "UNBEFRISTET",
+    "istGeringfuegigeBeschaeftigung": false,
+    "stellenlokationen": [
+      {
+        "adresse": {
+          "plz": "64283",
+          "ort": "Darmstadt",
+          "region": "HESSEN",
+          "land": "DEUTSCHLAND"
+        },
+        "breite": 49.8707487,
+        "laenge": 8.6524602
+      }
+    ],
+    "homeofficemoeglich": false,
+    "veroeffentlichungszeitraum": {
+      "von": "2026-08-22"
+    },
+    "datumErsteVeroeffentlichung": "2026-08-22",
+    "aenderungsdatum": "2026-10-17T12:30:53.326",
+    "externeURL": "https://deutschland-stellenmarkt.de/job_show.php?id=bfa$bfa_11112-13335-1791801-0-S",
+    "hauptberuf": "Recruiter/in",
+    "alternativBeruf1": "Betriebswirt/in (Fachschule) - Personalwirtschaft/Bachelor Professional in Wirtschaft",
+    "firma": "Randstad Deutschland GmbH & Co. KG",
+    "referenznummer": "11112-13335-1791801-0-S",
+    "entfernung": 0,
+    "alleBerufe": [
+      "Recruiter/in",
+      "Betriebswirt/in (Fachschule) - Personalwirtschaft/Bachelor Professional in Wirtschaft"
+    ]
+  },
+  {
+    "stellenangebotsart": "ARBEIT",
+    "stellenangebotsTitel": "Werkstudent Recruiting (m/w/d)",
+    "quereinstiegGeeignet": false,
+    "arbeitszeitVollzeit": true,
+    "eintrittszeitraum": {
+      "von": "2026-11-09"
+    },
+    "verguetungsangabe": "JAHRESGEHALT",
+    "artDerVerguetung": "GEHALTSSPANNE",
+    "gehaltsspanneVon": 15000.0,
+    "gehaltsspanneBis": 16000.0,
+    "vertragsdauer": "KEINE_ANGABE",
+    "istGeringfuegigeBeschaeftigung": false,
+    "stellenlokationen": [
+      {
+        "adresse": {
+          "plz": "64293",
+          "ort": "Darmstadt",
+          "region": "HESSEN",
+          "land": "DEUTSCHLAND"
+        },
+        "breite": 49.882459535,
+        "laenge": 8.630528663
+      }
+    ],
+    "chiffrenummer": "VA57-42889-DA",
+    "veroeffentlichungszeitraum": {
+      "von": "2026-11-09"
+    },
+    "datumErsteVeroeffentlichung": "2026-11-09",
+    "aenderungsdatum": "2026-11-09T07:46:32.904",
+    "hauptberuf": "Recruiter/in",
+    "firma": "FERCHAU GmbH Niederlassung Darmstadt",
+    "arbeitgeberKundennummerHash": "i_mxlN4n_NCqiLcov9Xu4kSMtEDm7cq5uFVsJxwS6fo=",
+    "referenznummer": "12265-524158_JB5294030-S",
+    "entfernung": 2,
+    "alleBerufe": [
+      "Recruiter/in"
+    ]
+  },
+  {
+    "stellenangebotsart": "ARBEIT",
+    "stellenangebotsTitel": "Werkstudent Mitnahmelager (m/w/d)",
+    "quereinstiegGeeignet": false,
+    "arbeitszeitSchichtNachtWochenende": false,
+    "arbeitszeitTeilzeitAbend": false,
+    "arbeitszeitTeilzeitNachmittag": false,
+    "arbeitszeitTeilzeitVormittag": false,
+    "arbeitszeitTeilzeitFlexibel": false,
+    "arbeitszeitVollzeit": false,
+    "eintrittszeitraum": {
+      "von": "2026-11-10"
+    },
+    "verguetungsangabe": "JAHRESGEHALT",
+    "artDerVerguetung": "GEHALTSSPANNE",
+    "gehaltsspanneVon": 29100.0,
+    "gehaltsspanneBis": 37898.0,
+    "vertragsdauer": "KEINE_ANGABE",
+    "istGeringfuegigeBeschaeftigung": false,
+    "stellenlokationen": [
+      {
+        "adresse": {
+          "plz": "64331",
+          "ort": "Weiterstadt",
+          "region": "HESSEN",
+          "land": "DEUTSCHLAND"
+        },
+        "breite": 49.9122373,
+        "laenge": 8.5920236
+      }
+    ],
+    "homeofficemoeglich": false,
+    "veroeffentlichungszeitraum": {
+      "von": "2026-11-10"
+    },
+    "datumErsteVeroeffentlichung": "2026-11-10",
+    "aenderungsdatum": "2026-11-10T07:04:26.286",
+    "externeURL": "https://jobs.meinestadt.de/deutschland/premium?id=100016105036&ref=393&tmp=100016105036&ecid=affiliate.b2c.arbeitsagentur.non-paid.jobs.CPC.nn.393.101528.",
+    "hauptberuf": "Lager- und Transportarbeiter/in",
+    "firma": "Hans Segmüller Polstermöbelfabrik GmbH & Co. KG",
+    "referenznummer": "19146-100016105036-S",
+    "entfernung": 6,
+    "alleBerufe": [
+      "Lager- und Transportarbeiter/in"
+    ]
+  },
+  {
+    "stellenangebotsart": "ARBEIT",
+    "stellenangebotsTitel": "Werkstudent/in der Erziehungswissenschaften gesucht",
+    "arbeitszeitSchichtNachtWochenende": false,
+    "arbeitszeitTeilzeitAbend": true,
+    "arbeitszeitTeilzeitNachmittag": true,
+    "arbeitszeitTeilzeitVormittag": true,
+    "arbeitszeitTeilzeitFlexibel": false,
+    "arbeitszeitVollzeit": false,
+    "eintrittszeitraum": {
+      "von": "2025-03-26"
+    },
+    "verguetungsangabe": "KEINE_ANGABEN",
+    "vertragsdauer": "UNBEFRISTET",
+    "stellenlokationen": [
+      {
+        "adresse": {
+          "ort": "Darmstadt",
+          "region": "HESSEN",
+          "land": "DEUTSCHLAND"
+        },
+        "breite": 49.8720828,
+        "laenge": 8.6562721
+      }
+    ],
+    "veroeffentlichungszeitraum": {
+      "von": "2025-03-26"
+    },
+    "datumErsteVeroeffentlichung": "2025-03-26",
+    "aenderungsdatum": "2025-12-02T10:02:36.969",
+    "hauptberuf": "Kinderbetreuer/in",
+    "firma": "Promedis24 GmbH",
+    "arbeitgeberKundennummerHash": "6p0LTgAr0pGyuc5BedE0QYvJmovyfX-IiBg7wMfltIc=",
+    "referenznummer": "10001-1001286921-S",
+    "entfernung": 0,
+    "alleBerufe": [
+      "Kinderbetreuer/in"
+    ]
+  },
+  {
+    "stellenangebotsart": "ARBEIT",
+    "stellenangebotsTitel": "Werkstudentin im Verkauf Weiterstadt",
+    "arbeitszeitSchichtNachtWochenende": false,
+    "arbeitszeitTeilzeitAbend": true,
+    "arbeitszeitTeilzeitNachmittag": true,
+    "arbeitszeitTeilzeitVormittag": true,
+    "arbeitszeitTeilzeitFlexibel": false,
+    "arbeitszeitVollzeit": false,
+    "eintrittszeitraum": {
+      "von": "2026-11-04"
+    },
+    "verguetungsangabe": "KEINE_ANGABEN",
+    "vertragsdauer": "UNBEFRISTET",
+    "stellenlokationen": [
+      {
+        "adresse": {
+          "plz": "64331",
+          "ort": "Weiterstadt",
+          "region": "HESSEN",
+          "land": "DEUTSCHLAND"
+        },
+        "breite": 49.9122373,
+        "laenge": 8.5920236
+      }
+    ],
+    "veroeffentlichungszeitraum": {
+      "von": "2026-11-02"
+    },
+    "datumErsteVeroeffentlichung": "2026-11-02",
+    "aenderungsdatum": "2026-11-04T09:55:40.250",
+    "hauptberuf": "Verkäufer/in",
+    "firma": "Hunkemöller Deutschland B.V. & Co. KG",
+    "arbeitgeberKundennummerHash": "ppMfDRr4O9q3oTfLOlaQQRZn-rdK52gROIdk6UXGTww=",
+    "referenznummer": "10001-1003947304-S",
+    "entfernung": 6,
+    "alleBerufe": [
+      "Verkäufer/in"
+    ]
+  },
+  {
+    "stellenangebotsart": "ARBEIT",
+    "stellenangebotsTitel": "Werkstudent/in der Sozialen Arbeit gesucht",
+    "arbeitszeitSchichtNachtWochenende": false,
+    "arbeitszeitTeilzeitAbend": true,
+    "arbeitszeitTeilzeitNachmittag": true,
+    "arbeitszeitTeilzeitVormittag": true,
+    "arbeitszeitTeilzeitFlexibel": false,
+    "arbeitszeitVollzeit": false,
+    "eintrittszeitraum": {
+      "von": "2025-03-26"
+    },
+    "verguetungsangabe": "KEINE_ANGABEN",
+    "vertragsdauer": "UNBEFRISTET",
+    "stellenlokationen": [
+      {
+        "adresse": {
+          "ort": "Darmstadt",
+          "region": "HESSEN",
+          "land": "DEUTSCHLAND"
+        },
+        "breite": 49.8720828,
+        "laenge": 8.6562721
+      }
+    ],
+    "veroeffentlichungszeitraum": {
+      "von": "2025-03-26"
+    },
+    "datumErsteVeroeffentlichung": "2025-03-26",
+    "aenderungsdatum": "2025-12-02T10:02:36.969",
+    "hauptberuf": "Kinderbetreuer/in",
+    "firma": "Promedis24 GmbH",
+    "arbeitgeberKundennummerHash": "6p0LTgAr0pGyuc5BedE0QYvJmovyfX-IiBg7wMfltIc=",
+    "referenznummer": "10001-1001286936-S",
+    "entfernung": 0,
+    "alleBerufe": [
+      "Kinderbetreuer/in"
+    ]
+  },
+  {
+    "stellenangebotsart": "ARBEIT",
+    "stellenangebotsTitel": "Werkstudent/in im pädagogischer Bereich gesucht",
+    "arbeitszeitSchichtNachtWochenende": false,
+    "arbeitszeitTeilzeitAbend": true,
+    "arbeitszeitTeilzeitNachmittag": true,
+    "arbeitszeitTeilzeitVormittag": true,
+    "arbeitszeitTeilzeitFlexibel": false,
+    "arbeitszeitVollzeit": false,
+    "eintrittszeitraum": {
+      "von": "2025-04-01"
+    },
+    "verguetungsangabe": "KEINE_ANGABEN",
+    "vertragsdauer": "UNBEFRISTET",
+    "stellenlokationen": [
+      {
+        "adresse": {
+          "ort": "Darmstadt",
+          "region": "HESSEN",
+          "land": "DEUTSCHLAND"
+        },
+        "breite": 49.8720828,
+        "laenge": 8.6562721
+      }
+    ],
+    "veroeffentlichungszeitraum": {
+      "von": "2025-03-26"
+    },
+    "datumErsteVeroeffentlichung": "2025-03-26",
+    "aenderungsdatum": "2025-12-02T10:02:36.969",
+    "hauptberuf": "Kinderbetreuer/in",
+    "firma": "Promedis24 GmbH",
+    "arbeitgeberKundennummerHash": "6p0LTgAr0pGyuc5BedE0QYvJmovyfX-IiBg7wMfltIc=",
+    "referenznummer": "10001-1001286723-S",
+    "entfernung": 0,
+    "alleBerufe": [
+      "Kinderbetreuer/in"
+    ]
+  },
+  {
+    "stellenangebotsart": "ARBEIT",
+    "stellenangebotsTitel": "Werkstudent Mitnahmelager (m/w/d), Logistik Mitnahme",
+    "quereinstiegGeeignet": false,
+    "arbeitszeitSchichtNachtWochenende": false,
+    "arbeitszeitTeilzeitAbend": false,
+    "arbeitszeitTeilzeitNachmittag": false,
+    "arbeitszeitTeilzeitVormittag": false,
+    "arbeitszeitTeilzeitFlexibel": false,
+    "arbeitszeitVollzeit": false,
+    "eintrittszeitraum": {
+      "von": "2026-12-01"
+    },
+    "verguetungsangabe": "KEINE_ANGABEN",
+    "vertragsdauer": "UNBEFRISTET",
+    "istGeringfuegigeBeschaeftigung": false,
+    "stellenlokationen": [
+      {
+        "adresse": {
+          "strasse": "Im Rödling 2",
+          "plz": "64331",
+          "ort": "Weiterstadt",
+          "region": "HESSEN",
+          "land": "DEUTSCHLAND"
+        },
+        "breite": 49.897026,
+        "laenge": 8.599626
+      }
+    ],
+    "homeofficemoeglich": false,
+    "veroeffentlichungszeitraum": {
+      "von": "2026-11-09"
+    },
+    "datumErsteVeroeffentlichung": "2026-11-09",
+    "aenderungsdatum": "2026-11-12T17:33:42.988",
+    "externeURL": "https://www.finest-jobs.com/stellenanzeige/Werkstudent-Mitnahmelager-D-1336168?cp=BA",
+    "hauptberuf": "Bürokaufmann/-frau",
+    "firma": "Hans Segmüller Polstermöbelfabrik GmbH & Co. KG",
+    "referenznummer": "12811-2374875-S",
+    "entfernung": 5,
+    "alleBerufe": [
+      "Bürokaufmann/-frau"
+    ]
+  },
+  {
+    "stellenangebotsart": "ARBEIT",
+    "stellenangebotsTitel": "Werkstudent (m/w/d)  - Tagesgruppe PETRA",
+    "quereinstiegGeeignet": false,
+    "arbeitszeitVollzeit": true,
+    "eintrittszeitraum": {
+      "von": "2026-10-27"
+    },
+    "verguetungsangabe": "KEINE_ANGABEN",
+    "vertragsdauer": "UNBEFRISTET",
+    "istGeringfuegigeBeschaeftigung": false,
+    "stellenlokationen": [
+      {
+        "adresse": {
+          "strasse": "Georg-Storm-Straße 44",
+          "plz": "64331",
+          "ort": "Weiterstadt",
+          "region": "HESSEN",
+          "land": "DEUTSCHLAND"
+        },
+        "breite": 49.904649,
+        "laenge": 8.5875075
+      }
+    ],
+    "veroeffentlichungszeitraum": {
+      "von": "2026-08-25"
+    },
+    "datumErsteVeroeffentlichung": "2026-08-25",
+    "aenderungsdatum": "2026-10-26T10:31:52.629",
+    "hauptberuf": "Sozialarbeiter/in / Sozialpädagoge/-pädagogin",
+    "firma": "Projekt PETRA GmbH & Co. KG",
+    "arbeitgeberKundennummerHash": "OqJtWjFtmLb-evKx1bTh1sLtHwRq9mukiYCga_PThaw=",
+    "referenznummer": "17548-k59312.1671-S",
+    "entfernung": 6,
+    "alleBerufe": [
+      "Sozialarbeiter/in / Sozialpädagoge/-pädagogin"
+    ]
+  },
+  {
+    "stellenangebotsart": "ARBEIT",
+    "stellenangebotsTitel": "Werkstudent (m/w/d) für den konstruktiven Wasserbau, Darmstadt",
+    "quereinstiegGeeignet": false,
+    "arbeitszeitSchichtNachtWochenende": false,
+    "arbeitszeitTeilzeitAbend": false,
+    "arbeitszeitTeilzeitNachmittag": false,
+    "arbeitszeitTeilzeitVormittag": false,
+    "arbeitszeitTeilzeitFlexibel": false,
+    "arbeitszeitVollzeit": false,
+    "eintrittszeitraum": {
+      "von": "2026-11-11"
+    },
+    "verguetungsangabe": "KEINE_ANGABEN",
+    "vertragsdauer": "UNBEFRISTET",
+    "istGeringfuegigeBeschaeftigung": false,
+    "stellenlokationen": [
+      {
+        "adresse": {
+          "strasse": "Heinrich-Hertz-Straße 2",
+          "plz": "64295",
+          "ort": "Darmstadt",
+          "region": "HESSEN",
+          "land": "DEUTSCHLAND"
+        },
+        "breite": 49.868361,
+        "laenge": 8.627958
+      }
+    ],
+    "homeofficemoeglich": false,
+    "veroeffentlichungszeitraum": {
+      "von": "2025-12-17"
+    },
+    "datumErsteVeroeffentlichung": "2025-12-17",
+    "aenderungsdatum": "2026-11-11T17:37:31.183",
+    "externeURL": "https://www.finest-jobs.com/stellenanzeige/Werkstudent-D-Fuer-Den-Konstruktiven-Wasserbau-1211254?cp=BA",
+    "hauptberuf": "Ingenieur/in - Wasserwirtschaft",
+    "firma": "KREBS+KIEFER Ingenieure GmbH",
+    "referenznummer": "12811-2046188-S",
+    "entfernung": 2,
+    "alleBerufe": [
+      "Ingenieur/in - Wasserwirtschaft"
+    ]
+  },
+  {
+    "stellenangebotsart": "ARBEIT",
+    "stellenangebotsTitel": "Werkstudent Kundenberatung und  Fahrzeugankauf (m/w/d)",
+    "quereinstiegGeeignet": false,
+    "eintrittszeitraum": {
+      "von": "2026-11-11"
+    },
+    "verguetungsangabe": "KEINE_ANGABEN",
+    "vertragsdauer": "KEINE_ANGABE",
+    "istGeringfuegigeBeschaeftigung": false,
+    "stellenlokationen": [
+      {
+        "adresse": {
+          "strasse": "Sprendlinger Landstraße 173 a",
+          "plz": "63069",
+          "ort": "Offenbach am Main",
+          "region": "HESSEN",
+          "land": "DEUTSCHLAND"
+        },
+        "breite": 50.084937,
+        "laenge": 8.7456015
+      }
+    ],
+    "chiffrenummer": "1",
+    "veroeffentlichungszeitraum": {
+      "von": "2026-11-11"
+    },
+    "datumErsteVeroeffentlichung": "2026-10-28",
+    "aenderungsdatum": "2026-11-11T09:06:31.730",
+    "hauptberuf": "Fachverkäufer/in - Kraftfahrzeuge",
+    "firma": "AUTO1 Group AG",
+    "arbeitgeberKundennummerHash": "60ZeHzILhonuulkED-vT8iTJBw-SDuVf9HfFrDYzn9Q=",
+    "referenznummer": "17838-AG1JC000397_P050228-S",
+    "entfernung": 25,
+    "alleBerufe": [
+      "Fachverkäufer/in - Kraftfahrzeuge"
+    ]
+  },
+  {
+    "stellenangebotsart": "ARBEIT",
+    "stellenangebotsTitel": "WERKSTUDENT* IM VERKAUF, Filiale #15862",
+    "quereinstiegGeeignet": false,
+    "arbeitszeitSchichtNachtWochenende": false,
+    "arbeitszeitTeilzeitAbend": false,
+    "arbeitszeitTeilzeitNachmittag": false,
+    "arbeitszeitTeilzeitVormittag": false,
+    "arbeitszeitTeilzeitFlexibel": false,
+    "arbeitszeitVollzeit": false,
+    "eintrittszeitraum": {
+      "von": "2026-11-13"
+    },
+    "verguetungsangabe": "KEINE_ANGABEN",
+    "vertragsdauer": "UNBEFRISTET",
+    "istGeringfuegigeBeschaeftigung": false,
+    "stellenlokationen": [
+      {
+        "adresse": {
+          "strasse": "Gutenbergstraße 5",
+          "plz": "64331",
+          "ort": "Weiterstadt",
+          "region": "HESSEN",
+          "land": "DEUTSCHLAND"
+        },
+        "breite": 49.892175,
+        "laenge": 8.607456
+      }
+    ],
+    "homeofficemoeglich": false,
+    "veroeffentlichungszeitraum": {
+      "von": "2026-10-16"
+    },
+    "datumErsteVeroeffentlichung": "2026-10-16",
+    "aenderungsdatum": "2026-11-13T17:33:34.257",
+    "externeURL": "https://www.finest-jobs.com/stellenanzeige/Werkstudent-Im-Verkauf-1327375?cp=BA",
+    "hauptberuf": "Fachkraft - Marketing/Verkauf/Vertrieb",
+    "firma": "NEW YORKER",
+    "referenznummer": "12811-2358685-S",
+    "entfernung": 4,
+    "alleBerufe": [
+      "Fachkraft - Marketing/Verkauf/Vertrieb"
+    ]
+  },
+  {
+    "stellenangebotsart": "ARBEIT",
+    "stellenangebotsTitel": "Werkstudent (m/w/d) Vertrieb | Telefonakquise",
+    "quereinstiegGeeignet": false,
+    "arbeitszeitTeilzeitNachmittag": true,
+    "arbeitszeitTeilzeitVormittag": true,
+    "eintrittszeitraum": {
+      "von": "2026-08-28"
+    },
+    "verguetungsangabe": "STUNDENLOHN",
+    "artDerVerguetung": "GEHALTSSPANNE",
+    "gehaltsspanneVon": 14.0,
+    "gehaltsspanneBis": 18.0,
+    "vertragsdauer": "UNBEFRISTET",
+    "istGeringfuegigeBeschaeftigung": false,
+    "stellenlokationen": [
+      {
+        "adresse": {
+          "strasse": "Herriotstraße 3",
+          "plz": "60528",
+          "ort": "Frankfurt am Main",
+          "region": "HESSEN",
+          "land": "DEUTSCHLAND"
+        },
+        "breite": 50.080212,
+        "laenge": 8.6287995
+      }
+    ],
+    "chiffrenummer": "423463",
+    "veroeffentlichungszeitraum": {
+      "von": "2026-08-28"
+    },
+    "datumErsteVeroeffentlichung": "2026-08-28",
+    "aenderungsdatum": "2026-08-28T12:23:39.210",
+    "hauptberuf": "Vertriebsassistent/in",
+    "firma": "WISAG Job & Karriere GmbH & Co. KG",
+    "arbeitgeberKundennummerHash": "UdF-Z6KePpsDlzq0Bb3kRzTlB4AxapoxEVAwux12z-A=",
+    "referenznummer": "13465-00021a67ccf001-S",
+    "entfernung": 23,
+    "alleBerufe": [
+      "Vertriebsassistent/in"
+    ]
+  },
+  {
+    "stellenangebotsart": "ARBEIT",
+    "stellenangebotsTitel": "Werkstudent (m/w/d) Personalentwicklung,München,Nürnberg,Dres...",
+    "quereinstiegGeeignet": false,
+    "arbeitszeitSchichtNachtWochenende": false,
+    "arbeitszeitTeilzeitAbend": false,
+    "arbeitszeitTeilzeitNachmittag": true,
+    "arbeitszeitTeilzeitVormittag": true,
+    "arbeitszeitTeilzeitFlexibel": false,
+    "arbeitszeitVollzeit": false,
+    "eintrittszeitraum": {
+      "von": "2026-11-07"
+    },
+    "verguetungsangabe": "KEINE_ANGABEN",
+    "vertragsdauer": "UNBEFRISTET",
+    "istGeringfuegigeBeschaeftigung": false,
+    "stellenlokationen": [
+      {
+        "adresse": {
+          "strasse": "Heinrich-Hertz-Straße 2",
+          "plz": "64295",
+          "ort": "Darmstadt",
+          "region": "HESSEN",
+          "land": "DEUTSCHLAND"
+        },
+        "breite": 49.868361,
+        "laenge": 8.627958
+      }
+    ],
+    "homeofficemoeglich": false,
+    "veroeffentlichungszeitraum": {
+      "von": "2026-08-14"
+    },
+    "datumErsteVeroeffentlichung": "2026-08-14",
+    "aenderungsdatum": "2026-11-07T12:31:21.441",
+    "externeURL": "https://www.finest-jobs.com/stellenanzeige/Werkstudent-D-Personalentwicklung-1301710?cp=BA",
+    "hauptberuf": "Leiter/in - Personalentwicklung",
+    "firma": "Dorsch Service GmbH",
+    "referenznummer": "12811-2314274-S",
+    "entfernung": 2,
+    "alleBerufe": [
+      "Leiter/in - Personalentwicklung"
+    ]
+  },
+  {
+    "stellenangebotsart": "ARBEIT",
+    "stellenangebotsTitel": "Werkstudent im kaufmännischen Bereich (m/w/d)",
+    "quereinstiegGeeignet": false,
+    "arbeitszeitSchichtNachtWochenende": false,
+    "arbeitszeitTeilzeitAbend": false,
+    "arbeitszeitTeilzeitNachmittag": false,
+    "arbeitszeitTeilzeitVormittag": false,
+    "arbeitszeitTeilzeitFlexibel": false,
+    "arbeitszeitVollzeit": false,
+    "eintrittszeitraum": {
+      "von": "2026-11-04"
+    },
+    "verguetungsangabe": "KEINE_ANGABEN",
+    "vertragsdauer": "UNBEFRISTET",
+    "istGeringfuegigeBeschaeftigung": false,
+    "stellenlokationen": [
+      {
+        "adresse": {
+          "strasse": "Waldecker Straße 11",
+          "plz": "64546",
+          "ort": "Mörfelden-Walldorf",
+          "region": "HESSEN",
+          "land": "DEUTSCHLAND"
+        },
+        "breite": 49.988547,
+        "laenge": 8.5777065
+      }
+    ],
+    "homeofficemoeglich": false,
+    "veroeffentlichungszeitraum": {
+      "von": "2026-06-10"
+    },
+    "datumErsteVeroeffentlichung": "2026-06-10",
+    "aenderungsdatum": "2026-11-04T11:31:43.438",
+    "hauptberuf": "Straßenbauingenieur/in",
+    "alternativBeruf1": "Ingenieur/in - Verkehrswesen",
+    "alternativBeruf2": "Tiefbauingenieur/in",
+    "firma": "Schnorpfeil Rhein-Main GmbH & Co. KG",
+    "arbeitgeberKundennummerHash": "OBbfnGpwsdnF1QsiywCMC11xxkoxnc9yR2bne89I4Ko=",
+    "referenznummer": "13529-k13112.372-S",
+    "entfernung": 14,
+    "alleBerufe": [
+      "Straßenbauingenieur/in",
+      "Ingenieur/in - Verkehrswesen",
+      "Tiefbauingenieur/in"
+    ]
+  },
+  {
+    "stellenangebotsart": "ARBEIT",
+    "stellenangebotsTitel": "Werkstudent Engineering & technisches Projektmanagement (m/w/d)",
+    "quereinstiegGeeignet": false,
+    "arbeitszeitVollzeit": true,
+    "eintrittszeitraum": {
+      "von": "2026-10-29"
+    },
+    "verguetungsangabe": "JAHRESGEHALT",
+    "artDerVerguetung": "GEHALTSSPANNE",
+    "gehaltsspanneVon": 10000.0,
+    "gehaltsspanneBis": 12000.0,
+    "vertragsdauer": "KEINE_ANGABE",
+    "istGeringfuegigeBeschaeftigung": false,
+    "stellenlokationen": [
+      {
+        "adresse": {
+          "plz": "60549",
+          "ort": "Frankfurt am Main",
+          "region": "HESSEN",
+          "land": "DEUTSCHLAND"
+        },
+        "breite": 50.043379791,
+        "laenge": 8.566029974
+      }
+    ],
+    "chiffrenummer": "VA49-53697-DA",
+    "veroeffentlichungszeitraum": {
+      "von": "2026-10-29"
+    },
+    "datumErsteVeroeffentlichung": "2026-10-29",
+    "aenderungsdatum": "2026-10-29T07:37:31.834",
+    "hauptberuf": "Ingenieur/in - Maschinenbau",
+    "alternativBeruf1": "Ingenieur/in - Luft- und Raumfahrttechnik",
+    "firma": "FERCHAU GmbH Niederlassung Darmstadt",
+    "arbeitgeberKundennummerHash": "i_mxlN4n_NCqiLcov9Xu4kSMtEDm7cq5uFVsJxwS6fo=",
+    "referenznummer": "12265-525940_JB5284832-S",
+    "entfernung": 20,
+    "alleBerufe": [
+      "Ingenieur/in - Maschinenbau",
+      "Ingenieur/in - Luft- und Raumfahrttechnik"
+    ]
+  },
+  {
+    "stellenangebotsart": "ARBEIT",
+    "stellenangebotsTitel": "Werkstudent *in / Fachliche Assistenz* Schwerpunkt Datenschutzrecht, Alnatura Campus Darmstadt",
+    "quereinstiegGeeignet": false,
+    "arbeitszeitSchichtNachtWochenende": false,
+    "arbeitszeitTeilzeitAbend": false,
+    "arbeitszeitTeilzeitNachmittag": true,
+    "arbeitszeitTeilzeitVormittag": true,
+    "arbeitszeitTeilzeitFlexibel": false,
+    "arbeitszeitVollzeit": false,
+    "eintrittszeitraum": {
+      "von": "2026-11-06"
+    },
+    "verguetungsangabe": "KEINE_ANGABEN",
+    "vertragsdauer": "UNBEFRISTET",
+    "istGeringfuegigeBeschaeftigung": true,
+    "stellenlokationen": [
+      {
+        "adresse": {
+          "strasse": "Mahatma Gandhi Straße 7",
+          "plz": "64295",
+          "ort": "Darmstadt",
+          "region": "HESSEN",
+          "land": "DEUTSCHLAND"
+        },
+        "breite": 49.854726,
+        "laenge": 8.625654
+      }
+    ],
+    "homeofficemoeglich": false,
+    "veroeffentlichungszeitraum": {
+      "von": "2026-10-08"
+    },
+    "datumErsteVeroeffentlichung": "2026-10-08",
+    "aenderungsdatum": "2026-11-06T07:02:38.957",
+    "externeURL": "https://www.finest-jobs.com/stellenanzeige/Werkstudent-In-Fachliche-Assistenz-Schwerpunkt-Dat-1324360?cp=BA",
+    "hauptberuf": "Rechtsanwaltsgehilfe/-gehilfin",
+    "firma": "Alnatura Mitarbeit Zentrale",
+    "referenznummer": "12811-2353385-S",
+    "entfernung": 3,
+    "alleBerufe": [
+      "Rechtsanwaltsgehilfe/-gehilfin"
+    ]
+  },
+  {
+    "stellenangebotsart": "ARBEIT",
+    "stellenangebotsTitel": "Werkstudent:in als Restaurant-Mitarbeiter:in - TZ",
+    "quereinstiegGeeignet": false,
+    "arbeitszeitSchichtNachtWochenende": false,
+    "arbeitszeitTeilzeitAbend": true,
+    "arbeitszeitTeilzeitNachmittag": true,
+    "arbeitszeitTeilzeitVormittag": true,
+    "arbeitszeitTeilzeitFlexibel": false,
+    "arbeitszeitVollzeit": false,
+    "eintrittszeitraum": {
+      "von": "2026-11-03"
+    },
+    "verguetungsangabe": "KEINE_ANGABEN",
+    "vertragsdauer": "KEINE_ANGABE",
+    "istGeringfuegigeBeschaeftigung": false,
+    "stellenlokationen": [
+      {
+        "adresse": {
+          "strasse": "Terminal 1, Ebene 0, Bereich A",
+          "plz": "60549",
+          "ort": "Frankfurt am Main",
+          "region": "HESSEN",
+          "land": "DEUTSCHLAND"
+        },
+        "breite": 50.0433798,
+        "laenge": 8.56603
+      }
+    ],
+    "homeofficemoeglich": false,
+    "veroeffentlichungszeitraum": {
+      "von": "2026-08-13"
+    },
+    "datumErsteVeroeffentlichung": "2026-08-13",
+    "aenderungsdatum": "2026-11-03T14:58:05.380",
+    "hauptberuf": "Servicekraft - Gastronomie und Gastgewerbe",
+    "alternativBeruf1": "Helfer/in - Gastgewerbe",
+    "alternativBeruf2": "Helfer/in - Verkauf",
+    "firma": "McDonald's Deutschland LLC",
+    "arbeitgeberKundennummerHash": "EBNGIKlgLRzixsNuFLCjIfdVlEf2Uwlqy6kj1WHVy_Q=",
+    "referenznummer": "12280-2026-78869-0-S",
+    "entfernung": 20,
+    "alleBerufe": [
+      "Servicekraft - Gastronomie und Gastgewerbe",
+      "Helfer/in - Gastgewerbe",
+      "Helfer/in - Verkauf"
+    ]
+  },
+  {
+    "stellenangebotsart": "ARBEIT",
+    "stellenangebotsTitel": "Werkstudent (M/W/D) Fahrer für Fahrzeug-Überführung",
+    "quereinstiegGeeignet": true,
+    "arbeitszeitSchichtNachtWochenende": false,
+    "arbeitszeitTeilzeitAbend": false,
+    "arbeitszeitTeilzeitNachmittag": false,
+    "arbeitszeitTeilzeitVormittag": false,
+    "arbeitszeitTeilzeitFlexibel": false,
+    "arbeitszeitVollzeit": false,
+    "eintrittszeitraum": {
+      "von": "2026-07-28"
+    },
+    "verguetungsangabe": "STUNDENLOHN",
+    "artDerVerguetung": "FESTGEHALT",
+    "festgehalt": 13.9,
+    "vertragsdauer": "KEINE_ANGABE",
+    "istGeringfuegigeBeschaeftigung": true,
+    "stellenlokationen": [
+      {
+        "adresse": {
+          "plz": "60549",
+          "ort": "Frankfurt am Main",
+          "region": "HESSEN",
+          "land": "DEUTSCHLAND"
+        },
+        "breite": 50.0433798,
+        "laenge": 8.56603
+      }
+    ],
+    "veroeffentlichungszeitraum": {
+      "von": "2026-07-21"
+    },
+    "datumErsteVeroeffentlichung": "2026-07-21",
+    "aenderungsdatum": "2026-07-28T09:08:55.477",
+    "hauptberuf": "Auslieferungsfahrer/in (nicht Verkaufsfahrer/in)",
+    "alternativBeruf1": "Berufskraftfahrer/in",
+    "alternativBeruf2": "Fahrzeugpfleger/in",
+    "firma": "Logiston GmbH",
+    "arbeitgeberKundennummerHash": "xUQ8mUlTs4GM2-_hOOM9qZuyhd0boeJ4W7g77FG-Vv0=",
+    "referenznummer": "10001-1003418645-S",
+    "entfernung": 20,
+    "alleBerufe": [
+      "Auslieferungsfahrer/in (nicht Verkaufsfahrer/in)",
+      "Berufskraftfahrer/in",
+      "Fahrzeugpfleger/in"
+    ]
+  },
+  {
+    "stellenangebotsart": "ARBEIT",
+    "stellenangebotsTitel": "Werkstudent:in als Restaurant-Mitarbeiter:in - TZ",
+    "quereinstiegGeeignet": false,
+    "arbeitszeitSchichtNachtWochenende": false,
+    "arbeitszeitTeilzeitAbend": true,
+    "arbeitszeitTeilzeitNachmittag": true,
+    "arbeitszeitTeilzeitVormittag": true,
+    "arbeitszeitTeilzeitFlexibel": false,
+    "arbeitszeitVollzeit": false,
+    "eintrittszeitraum": {
+      "von": "2026-11-13"
+    },
+    "verguetungsangabe": "KEINE_ANGABEN",
+    "vertragsdauer": "KEINE_ANGABE",
+    "istGeringfuegigeBeschaeftigung": false,
+    "stellenlokationen": [
+      {
+        "adresse": {
+          "strasse": "Am Schindberg 8",
+          "plz": "65474",
+          "ort": "Bischofsheim bei Rüsselsheim",
+          "region": "HESSEN",
+          "land": "DEUTSCHLAND"
+        },
+        "breite": 49.9767145,
+        "laenge": 8.3784385
+      }
+    ],
+    "veroeffentlichungszeitraum": {
+      "von": "2025-05-19"
+    },
+    "datumErsteVeroeffentlichung": "2025-05-19",
+    "aenderungsdatum": "2026-11-13T10:11:45.213",
+    "hauptberuf": "Servicekraft - Gastronomie und Gastgewerbe",
+    "alternativBeruf1": "Helfer/in - Gastgewerbe",
+    "alternativBeruf2": "Helfer/in - Verkauf",
+    "firma": "Walter Schiffers Systemgast. KG McDonalds",
+    "arbeitgeberKundennummerHash": "ncjoiAKqT8Oq2ekOINXwzYo_ff1picrHoFLvqrEOtaw=",
+    "referenznummer": "12280-2024-68448-0-S",
+    "entfernung": 23,
+    "alleBerufe": [
+      "Servicekraft - Gastronomie und Gastgewerbe",
+      "Helfer/in - Gastgewerbe",
+      "Helfer/in - Verkauf"
+    ]
+  },
+  {
+    "stellenangebotsart": "ARBEIT",
+    "stellenangebotsTitel": "Werkstudent*innen, Peter-Schöffer-Schule in Gernsheim",
+    "arbeitszeitSchichtNachtWochenende": false,
+    "arbeitszeitTeilzeitAbend": false,
+    "arbeitszeitTeilzeitNachmittag": true,
+    "arbeitszeitTeilzeitVormittag": true,
+    "arbeitszeitTeilzeitFlexibel": false,
+    "arbeitszeitVollzeit": false,
+    "eintrittszeitraum": {
+      "von": "2025-11-25"
+    },
+    "verguetungsangabe": "KEINE_ANGABEN",
+    "vertragsdauer": "BEFRISTET",
+    "befristungInMonaten": 12,
+    "stellenlokationen": [
+      {
+        "adresse": {
+          "strasse": "Schulstraße",
+          "hausnummer": "5A",
+          "plz": "64579",
+          "ort": "Gernsheim, Rhein",
+          "region": "HESSEN",
+          "land": "DEUTSCHLAND"
+        },
+        "breite": 49.750749,
+        "laenge": 8.4834405
+      }
+    ],
+    "chiffrenummer": "330/2025",
+    "veroeffentlichungszeitraum": {
+      "von": "2025-11-25"
+    },
+    "datumErsteVeroeffentlichung": "2025-11-25",
+    "aenderungsdatum": "2025-11-25T13:32:05.730",
+    "hauptberuf": "Pädagogische Fachkraft - Grundschulkindbetreuung",
+    "firma": "Der Kreisausschuss des Kreises Groß-Gerau",
+    "arbeitgeberKundennummerHash": "FEkTtSqrQoAnyUdgYWm1fVuzPVVyMsG8i6A4uIXRX6o=",
+    "referenznummer": "10001-1002204147-S",
+    "entfernung": 18,
+    "alleBerufe": [
+      "Pädagogische Fachkraft - Grundschulkindbetreuung"
+    ]
+  },
+  {
+    "stellenangebotsart": "ARBEIT",
+    "stellenangebotsTitel": "Lagerist/Kommissionierer (m/w/d) in Vollzeit/Teilzeit/Werkstudent/Minijob",
+    "quereinstiegGeeignet": true,
+    "arbeitszeitSchichtNachtWochenende": true,
+    "arbeitszeitTeilzeitAbend": false,
+    "arbeitszeitTeilzeitNachmittag": true,
+    "arbeitszeitTeilzeitVormittag": true,
+    "arbeitszeitTeilzeitFlexibel": false,
+    "arbeitszeitVollzeit": true,
+    "eintrittszeitraum": {
+      "von": "2026-11-12"
+    },
+    "verguetungsangabe": "STUNDENLOHN",
+    "artDerVerguetung": "FESTGEHALT",
+    "festgehalt": 16.0,
+    "vertragsdauer": "UNBEFRISTET",
+    "stellenlokationen": [
+      {
+        "adresse": {
+          "strasse": "Lilienthalstr.",
+          "hausnummer": "30-32",
+          "plz": "64625",
+          "ort": "Bensheim",
+          "region": "HESSEN",
+          "land": "DEUTSCHLAND"
+        },
+        "breite": 49.686723,
+        "laenge": 8.5906035
+      }
+    ],
+    "veroeffentlichungszeitraum": {
+      "von": "2026-09-29"
+    },
+    "datumErsteVeroeffentlichung": "2026-09-25",
+    "aenderungsdatum": "2026-11-12T08:43:19.704",
+    "hauptberuf": "Lager- und Transportarbeiter/in",
+    "alternativBeruf1": "Kommissionierer/in",
+    "firma": "Ecoflow Dynamics GmbH",
+    "arbeitgeberKundennummerHash": "KibFYFJeBchOQilAZhTadUc7jV6VfIifSopiy56wkbo=",
+    "referenznummer": "10001-1003765432-S",
+    "entfernung": 21,
+    "alleBerufe": [
+      "Lager- und Transportarbeiter/in",
+      "Kommissionierer/in"
+    ]
+  },
+  {
+    "stellenangebotsart": "ARBEIT",
+    "stellenangebotsTitel": "Büroassistenz / Mitarbeiter/in Büroorganisation / Werkstudent/in (m/w/d) für unsere Kanzlei gesucht!",
+    "quereinstiegGeeignet": true,
+    "arbeitszeitTeilzeitNachmittag": true,
+    "arbeitszeitTeilzeitVormittag": true,
+    "eintrittszeitraum": {
+      "von": "2026-11-06"
+    },
+    "verguetungsangabe": "STUNDENLOHN",
+    "artDerVerguetung": "GEHALTSSPANNE",
+    "gehaltsspanneVon": 15,
+    "gehaltsspanneBis": 25,
+    "vertragsdauer": "UNBEFRISTET",
+    "stellenlokationen": [
+      {
+        "adresse": {
+          "strasse": "Hahnstr.",
+          "hausnummer": "38",
+          "plz": "60528",
+          "ort": "Frankfurt am Main",
+          "region": "HESSEN",
+          "land": "DEUTSCHLAND"
+        },
+        "breite": 50.082444,
+        "laenge": 8.6331645
+      }
+    ],
+    "veroeffentlichungszeitraum": {
+      "von": "2026-11-06"
+    },
+    "datumErsteVeroeffentlichung": "2026-11-06",
+    "aenderungsdatum": "2026-11-06T16:57:43.135",
+    "hauptberuf": "Sekretär/in",
+    "alternativBeruf1": "Assistent/in - Steuerberatung",
+    "firma": "Rainer Schorsch Steuerberater Fachanwalt für Steuerrecht",
+    "arbeitgeberKundennummerHash": "mjNLOAoe_RH-_Xb8kjQEi3KFR-d3GF1l8QqLGbh1cL0=",
+    "referenznummer": "10001-1003979864-S",
+    "entfernung": 24,
+    "alleBerufe": [
+      "Sekretär/in",
+      "Assistent/in - Steuerberatung"
+    ]
+  }
+]

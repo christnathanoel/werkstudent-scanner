@@ -1,0 +1,48 @@
+{
+  "stellenangebotsart": "ARBEIT",
+  "stellenangebotsTitel": "Werkstudent:in als Restaurant-Mitarbeiter:in - TZ",
+  "quereinstiegGeeignet": false,
+  "stellenangebotsBeschreibung": "Gönn dir einen sicheren und spannenden Job, um im Studium etwas dazuzuverdienen. Arbeite in der Küche, an der Kasse, im McCafé® und am McDrive®.\n  •      Arbeite bei der Nr. 1 der Systemgastronomie.\n •      Tariflohn mit Zuschlägen für Feiertage und Nachtschichten sowie Urlaubs- und Weihnachtsgeld.\n •      Bei dir um die Ecke, mit flexiblen Zeiten und bunten Teams.\n  \n Das spannende Berufsleben der Werkstudent:innen als Restaurant-Mitarbeiter:innen\n Schnuppere in eine aufregende und sichere Zukunft bei McDonald’s rein, denn egal, was Morgen bringt: Menschen lieben Leckeres. Heute und für immer!\n Du findest bei unseren rund 1.450 Filialen in Deutschland sicher einen Job bei dir in der Nähe, wo du als Werkstudent:in Gäste bedienst, z. B. an der Kasse, im McCafé® und am McDrive® oder auch in der Küche aushilfst.\n Wir planen deine Schichten so, dass du alle Vorlesungen schaffst und keine verpasst. Versprochen!\n So genießt du Teamwork, Tariflohn, Flexibilität, Abwechslung, Spaß, Burgerduft und ein tolles Arbeitsklima, das Leistung honoriert.\n Du profitierst auch von internen Weiterbildungen vor Ort. \n Du wirst Teil einer der größten und beliebtesten Marken der Welt, bei der allein in Deutschland rund 65.000 Mitarbeiter:innen aus über 100 Nationen tatkräftig als ein inklusives und diverses Team zusammenarbeiten. \n Worauf wartest du? Bewirb dich jetzt!\n  \n Die vielfältigen Aufgaben der Werkstudent:innen als Restaurant-Mitarbeiter:innen\n •      Du begrüßt, berätst und bedienst Gäste – mit einem Lächeln, Tipps und Professionalität.\n •      Du arbeitest an der Kasse, in der Küche, im McCafé® und am McDrive®.\n •      Du repräsentierst die Weltmarke McDonald’s gegenüber unseren Gästen.\n  \n Die idealen Voraussetzungen für Werkstudent:innen als Restaurant-Mitarbeiter:innen\n •      Du organisierst dich gern und gut selbst.\n •      Du arbeitest gern in diversen Teams.\n •      Du bist serviceorientiert, positiv eingestellt und freundlich.\n •      Du packst proaktiv mit an.",
+  "arbeitszeitSchichtNachtWochenende": false,
+  "arbeitszeitTeilzeitAbend": true,
+  "arbeitszeitTeilzeitNachmittag": true,
+  "arbeitszeitTeilzeitVormittag": true,
+  "arbeitszeitTeilzeitFlexibel": false,
+  "arbeitszeitVollzeit": false,
+  "eintrittszeitraum": {
+    "von": "2026-11-13"
+  },
+  "verguetungsangabe": "KEINE_ANGABEN",
+  "vertragsdauer": "KEINE_ANGABE",
+  "istGeringfuegigeBeschaeftigung": false,
+  "istBehinderungGefordert": false,
+  "stellenlokationen": [
+    {
+      "adresse": {
+        "strasse": "Am Schindberg 8",
+        "plz": "65474",
+        "ort": "Bischofsheim bei Rüsselsheim",
+        "region": "HESSEN",
+        "land": "DEUTSCHLAND"
+      },
+      "breite": 49.9767145,
+      "laenge": 8.3784385
+    }
+  ],
+  "istPrivateArbeitsvermittlung": false,
+  "istArbeitnehmerUeberlassung": false,
+  "veroeffentlichungszeitraum": {
+    "von": "2025-05-19"
+  },
+  "datumErsteVeroeffentlichung": "2025-05-19",
+  "aenderungsdatum": "2026-11-13T10:11:45.213",
+  "istBetreut": true,
+  "hauptberuf": "Servicekraft - Gastronomie und Gastgewerbe",
+  "alternativBeruf1": "Helfer/in - Gastgewerbe",
+  "alternativBeruf2": "Helfer/in - Verkauf",
+  "firma": "Walter Schiffers Systemgast. KG McDonalds",
+  "arbeitgeberKundennummerHash": "ncjoiAKqT8Oq2ekOINXwzYo_ff1picrHoFLvqrEOtaw=",
+  "allianzpartnerUrl": "www.mcdonalds.de",
+  "allianzpartnerName": "McDonald's Deutschland LLC",
+  "referenznummer": "12280-2024-68448-0-S"
+}

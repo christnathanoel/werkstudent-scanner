@@ -1,0 +1,46 @@
+{
+  "stellenangebotsart": "ARBEIT",
+  "stellenangebotsTitel": "Verkäufer (w/m/d) Bäckerei VZ / TZ-flexibel /Werkstudent/ Minijob",
+  "quereinstiegGeeignet": true,
+  "stellenangebotsBeschreibung": "Das Backhaus Schröer sucht zur Verstärkung des Teams in Frankfurt-Praunheim ab sofort\n\nmehrere flexible sowie engagierte Mitarbeiter (w/m/d) für den Backwarenverkauf.\n\nDie Stelle ist in Vollzeit, Teilzeit, auf 603,-Euro Basis (Minijob) oder auf Werkstudentenbasis zu besetzen.\n\nIhre Aufgaben:\n• kompetente, freundliche und serviceorientierte Kundenberatung\n• leidenschaftlicher Verkauf der Backwaren\n• Bedienung des Kassensystems\n• Aufbau der Theke im Hinblick auf eine verkaufsfördernde Warenpräsentation\n• Backen von Teiglingen\n• Brötchen belegen\n• stetiges Auffüllen der Backwaren\n• Einhaltung der gesetzlichen & betrieblichen Hygienevorschriften\n\nIhr Profil:\n• ein gepflegtes Erscheinungsbild\n• Zuverlässigkeit und Verantwortungsbewusstsein\n• möglichst zeitlich flexibel in der Schichteinteilung\n• Teamfähigkeit, Motivation sowie Kundenorientierung sehen wir als Grundvoraussetzungen für eine\ngelungene Zusammenarbeit\n• Berufserfahrung erwünscht, jedoch nicht zwingend erforderlich, Berufseinsteiger können sich auch gerne bewerben\n• Lernbereit\n\nUnsere Leistung an Sie:\n• intensive Einarbeitungsphase\n• Personalrabatt bei jedem Personaleinkauf\n• gutes Betriebsklima\n\nWünsche bzgl. Arbeitszeiten können berücksichtigt werden\n\nInteresse?\nWir freuen uns auf Ihre Bewerbung per Email, telefonisch oder schriftlich per Post unter:\n\nR.Kapur Backhaus Schröer\nzu Händen Frau Kapur\nEugen-Hartmann-Straße 7\n60488 Frankfurt am Main\n\nEmail:    rka.bhs@gmail.com\nTelefon: 0152-55992344",
+  "arbeitszeitSchichtNachtWochenende": false,
+  "arbeitszeitTeilzeitAbend": true,
+  "arbeitszeitTeilzeitNachmittag": true,
+  "arbeitszeitTeilzeitVormittag": true,
+  "arbeitszeitTeilzeitFlexibel": false,
+  "arbeitszeitVollzeit": true,
+  "eintrittszeitraum": {
+    "von": "2026-09-03"
+  },
+  "verguetungsangabe": "KEINE_ANGABEN",
+  "vertragsdauer": "KEINE_ANGABE",
+  "stellenlokationen": [
+    {
+      "adresse": {
+        "strasse": "Eugen-Hartmann-Str.",
+        "hausnummer": "7",
+        "plz": "60488",
+        "ort": "Frankfurt am Main",
+        "ortsteil": "Praunheim",
+        "region": "HESSEN",
+        "land": "DEUTSCHLAND"
+      },
+      "breite": 50.1467686,
+      "laenge": 8.6103168
+    }
+  ],
+  "veroeffentlichungszeitraum": {
+    "von": "2026-07-26"
+  },
+  "datumErsteVeroeffentlichung": "2026-07-26",
+  "aenderungsdatum": "2026-09-03T10:30:23.668",
+  "istBetreut": true,
+  "hauptberuf": "Fachverkäufer/in - Lebensmittelhandwerk (Bäckerei)",
+  "alternativBeruf1": "Verkäufer/in - Nahrungsmittelhandwerk",
+  "alternativBeruf2": "Helfer/in - Verkauf",
+  "firma": "Rubina Kapur Backhaus Schröer",
+  "arbeitgeberKundennummerHash": "De7y4Z-ox58YcK8ZeHjJoEC1tfPYvJuefKBtwNorDDk=",
+  "allianzpartnerUrl": "http://www.arbeitsagentur.de",
+  "allianzpartnerName": "arbeitsagentur.de",
+  "referenznummer": "10001-1003444157-S"
+}

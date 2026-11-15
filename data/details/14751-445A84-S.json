@@ -1,0 +1,49 @@
+{
+  "stellenangebotsart": "ARBEIT",
+  "stellenangebotsTitel": "Werkstudent (m/w/d) Sozialpädagogik / Erziehungswissenschaften",
+  "quereinstiegGeeignet": false,
+  "stellenangebotsBeschreibung": "Stelleneinleitung\nDu studierst Pädagogik, Erziehungswissenschaften oder einen verwandten Studiengang und möchtest wertvolle Praxiserfahrung sammeln? Dann bist du bei uns genau richtig! Wir suchen für unsere Geschäftspartner, Träger von mehreren Kinderkrippen und Kindergärten in Frankfurt am Main, engagierte studentische Unterstützung. Deine individuellen Einsatzwünsche stimmen wir gerne mit dir ab.\n\nZusatzleistungen / Benefits\n\n- Übertarifliche Bezahlung sowie Urlaubs- und Weihnachtsgeld\n- Sichere, unbefristete Festanstellung mit Option auf Übernahme nach dem Studium\n- Internationales Team und eine Unternehmenskultur, in der Vertrauen, Fairness und Wertschätzung gelebt werden\n- Bis zu 400 € Empfehlungsprovision bei erfolgreicher Kandidatenvermittlung\n\n\n\nAufgaben\n\n- Kindgerechte Gestaltung von Bildungs- und Erziehungsprozessen in der jeweiligen Altersgruppe gestaltest du aktiv mit\n- Entwicklungsprozesse der Kinder beobachtest, begleitest und dokumentierst du sorgfältig\n- Theoretische Kenntnisse aus deinem Studium setzt du direkt in die Praxis um\n- Innerhalb des Teams bringst du dich mit Austausch und Unterstützung ein\n\n\n\nStellenanforderungen\n\n- Bescheinigung über einen Studienplatz der Erziehungswissenschaften, der Sozialen Arbeit oder der Kindheitspädagogik liegt vor -- auch als Werkstudent Pädagogik (m/w/d), studentische Hilfskraft Erziehungswissenschaften (m/w/d) oder pädagogische Aushilfe (m/w/d) bist du herzlich willkommen\n- Gute Deutschkenntnisse und Freude an der Arbeit mit Kindern zeichnen dich aus\n- Auf Kinder mit unterschiedlichen kulturellen und nationalen Hintergründen sowie verschiedenen sozialen Problemlagen kannst du dich einstellen\n\n\n\n",
+  "arbeitszeitSchichtNachtWochenende": false,
+  "arbeitszeitTeilzeitAbend": true,
+  "arbeitszeitTeilzeitNachmittag": true,
+  "arbeitszeitTeilzeitVormittag": true,
+  "arbeitszeitTeilzeitFlexibel": false,
+  "arbeitszeitVollzeit": false,
+  "eintrittszeitraum": {
+    "von": "2026-10-19"
+  },
+  "verguetungsangabe": "STUNDENLOHN",
+  "artDerVerguetung": "GEHALTSSPANNE",
+  "gehaltsspanneVon": 21.0,
+  "gehaltsspanneBis": 23.0,
+  "vertragsdauer": "UNBEFRISTET",
+  "istGeringfuegigeBeschaeftigung": false,
+  "istBehinderungGefordert": false,
+  "stellenlokationen": [
+    {
+      "adresse": {
+        "plz": "60313",
+        "ort": "Frankfurt am Main",
+        "region": "HESSEN",
+        "land": "DEUTSCHLAND"
+      },
+      "breite": 50.115356,
+      "laenge": 8.6832822
+    }
+  ],
+  "homeofficemoeglich": false,
+  "istPrivateArbeitsvermittlung": false,
+  "istArbeitnehmerUeberlassung": true,
+  "veroeffentlichungszeitraum": {
+    "von": "2026-10-15"
+  },
+  "datumErsteVeroeffentlichung": "2026-10-15",
+  "aenderungsdatum": "2026-10-15T14:35:59.354",
+  "externeURL": "https://bewerbung.jobs/cbb6171e-77d5-4715-ae2a-0a3d2650963e?source=00119ac8-3a27-4400-916b-5fea8eefc2a6",
+  "istBetreut": false,
+  "hauptberuf": "Sozialarbeiter/in / Sozialpädagoge/-pädagogin",
+  "firma": "WUTOW Professional GmbH",
+  "allianzpartnerUrl": "www.bewerbung.jobs",
+  "allianzpartnerName": "talent360 GmbH",
+  "referenznummer": "14751-445A84-S"
+}

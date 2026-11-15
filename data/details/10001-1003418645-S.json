@@ -1,0 +1,118 @@
+{
+  "stellenangebotsart": "ARBEIT",
+  "stellenangebotsTitel": "Werkstudent (M/W/D) Fahrer für Fahrzeug-Überführung",
+  "quereinstiegGeeignet": true,
+  "stellenangebotsBeschreibung": "Sehr geehrter Herr Bewerber, sehr geehrte Frau Bewerberin,\n\ntäglich werden in ganz Deutschland Fahrzeuge überführt. Gründe gibt es hierfür genügende. Zum einen müssen Neuwägen zu Ihren Besitzern gebracht werden, bzw. das alte Fahrzeug muss zurück zum Autohändler. Sie als Transferfahrer übernehmen dabei genau diese Aufgaben. Sie starten im Autohaus mit der Fahrzeugübernahme, schreiben ein Protokoll und fahren dieses Fahrzeug im Anschluss (auf Eigner Achse) direkt zum Kunden. Beim Kunden vor Ort übergeben Sie diesem seinen Neuwagen.\n\nGelegentlich werden auch Fahrzeuge aus dem Ausland überführt, ein gültiger Personalausweis bzw. Reisepass sind hierfür zwingend erforderlich.\n\nFolgende Kriterien sind für uns von besonderer Bedeutung.\n\nSie\n\n- sind min 21 Jahre alt\n- haben einen Führerschein der Klasse B\n- haben min zwei Jahre Fahrpraxis\n- haben ein tadelloses Führungszeugnis\n- haben weniger als drei Punkte in der KBA\n- haben ein Deutschland-Ticket\n\nWir Stellen Sie gerne als Werkstudent ein.\nFür eventuelle Rückfragen stehen wir Ihnen jederzeit zur Verfügung.\nBitte kontaktieren Sie uns über das angegebene E-mail-Adresse: recruiting@logiston.de\nWir freuen uns auf Ihre Bewerbung.",
+  "arbeitszeitSchichtNachtWochenende": false,
+  "arbeitszeitTeilzeitAbend": false,
+  "arbeitszeitTeilzeitNachmittag": false,
+  "arbeitszeitTeilzeitVormittag": false,
+  "arbeitszeitTeilzeitFlexibel": false,
+  "arbeitszeitVollzeit": false,
+  "eintrittszeitraum": {
+    "von": "2026-07-28"
+  },
+  "verguetungsangabe": "STUNDENLOHN",
+  "artDerVerguetung": "FESTGEHALT",
+  "festgehalt": 13.9,
+  "vertragsdauer": "KEINE_ANGABE",
+  "istGeringfuegigeBeschaeftigung": true,
+  "stellenlokationen": [
+    {
+      "adresse": {
+        "strasse": "Niddastraße",
+        "hausnummer": "74",
+        "plz": "60329",
+        "ort": "Frankfurt am Main",
+        "region": "HESSEN",
+        "land": "DEUTSCHLAND"
+      },
+      "breite": 50.1085516,
+      "laenge": 8.6609644
+    },
+    {
+      "adresse": {
+        "plz": "65183",
+        "ort": "Wiesbaden",
+        "region": "HESSEN",
+        "land": "DEUTSCHLAND"
+      },
+      "breite": 50.0842084,
+      "laenge": 8.2363992
+    },
+    {
+      "adresse": {
+        "plz": "70173",
+        "ort": "Stuttgart",
+        "region": "BADEN_WUERTTEMBERG",
+        "land": "DEUTSCHLAND"
+      },
+      "breite": 48.7812752,
+      "laenge": 9.1806188
+    },
+    {
+      "adresse": {
+        "plz": "60549",
+        "ort": "Frankfurt am Main",
+        "region": "HESSEN",
+        "land": "DEUTSCHLAND"
+      },
+      "breite": 50.0433798,
+      "laenge": 8.56603
+    },
+    {
+      "adresse": {
+        "plz": "63450",
+        "ort": "Hanau",
+        "region": "HESSEN",
+        "land": "DEUTSCHLAND"
+      },
+      "breite": 50.1275482,
+      "laenge": 8.9244473
+    },
+    {
+      "adresse": {
+        "plz": "76131",
+        "ort": "Karlsruhe, Baden",
+        "region": "BADEN_WUERTTEMBERG",
+        "land": "DEUTSCHLAND"
+      },
+      "breite": 49.0069955,
+      "laenge": 8.4139873
+    },
+    {
+      "adresse": {
+        "plz": "70180",
+        "ort": "Stuttgart",
+        "region": "BADEN_WUERTTEMBERG",
+        "land": "DEUTSCHLAND"
+      },
+      "breite": 48.7624685,
+      "laenge": 9.1750274
+    },
+    {
+      "adresse": {
+        "plz": "63065",
+        "ort": "Offenbach am Main",
+        "region": "HESSEN",
+        "land": "DEUTSCHLAND"
+      },
+      "breite": 50.1053813,
+      "laenge": 8.7667504
+    }
+  ],
+  "veroeffentlichungszeitraum": {
+    "von": "2026-07-21"
+  },
+  "datumErsteVeroeffentlichung": "2026-07-21",
+  "aenderungsdatum": "2026-07-28T09:08:55.477",
+  "istBetreut": false,
+  "hauptberuf": "Auslieferungsfahrer/in (nicht Verkaufsfahrer/in)",
+  "alternativBeruf1": "Berufskraftfahrer/in",
+  "alternativBeruf2": "Fahrzeugpfleger/in",
+  "firma": "Logiston GmbH",
+  "arbeitgeberKundennummerHash": "xUQ8mUlTs4GM2-_hOOM9qZuyhd0boeJ4W7g77FG-Vv0=",
+  "allianzpartnerUrl": "http://www.arbeitsagentur.de",
+  "allianzpartnerName": "arbeitsagentur.de",
+  "referenznummer": "10001-1003418645-S"
+}

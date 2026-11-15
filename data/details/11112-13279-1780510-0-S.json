@@ -1,0 +1,47 @@
+{
+  "stellenangebotsart": "ARBEIT",
+  "stellenangebotsTitel": "Werkstudent (m/w/d)",
+  "quereinstiegGeeignet": false,
+  "stellenangebotsBeschreibung": "Du möchtest nicht nur Kaffee kochen, sondern aktiv den Unternehmenserfolg mitgestalten? Dann bist du bei uns genau richtig! Als weltweit führender Personaldienstleister bieten wir dir bei Randstad in Darmstadt als Werkstudent (m/w/d) mit dem Schwerpunkt Vertrieb die perfekte Plattform, um deine theoretischen Kenntnisse in die Praxis umzusetzen.\nWenn du kommunikationsstark bist, keine Scheu vor dem Telefon hast und die Dynamik des Vertriebs kennenlernen möchtest, erwartet dich ein motiviertes Team, das dich intensiv einarbeitet und unterstützt. \nVielfalt willkommen: Wir stehen für Chancengleichheit. Bewerbungen von Menschen mit einer Behinderung sind bei uns ausdrücklich gern gesehen und werden bei gleicher Eignung vorrangig behandelt.\n\n\n  - Support für unser Consulting-Team: Du greifst unseren Consultantsunter die Arme und hältst ihnen im Vertriebsalltag den Rücken frei.\n- Talentscouting  Research: Über Jobbörsen und unser internes System begibst du dich auf die Suche nach passenden Profilen für unsere offenen Positionen.\n- Unterlagen-Check  Aufbereitung: Du gestaltest professionelle Kandidaten-Exposés und bereitest die Profile für die finale Vorstellung vor.\n-Strukturierte Datenpflege: Unser CRM-System ist bei dir in guten Händen 8211; du pflegst Stammdaten eigenverantwortlich und hältst sie sauber.\n- Administrative Absicherung: Mit organisatorischen To-dos stellst du reibungslose Abläufe im Hintergrund sicher.\n\nWerkstudent (m/w/d)\n\n\n\n  - Du bist aktuell an einer Hochschule oder Universität eingeschrieben.\n  - Erste Insights: Idealerweise hast du schon mal ins Personalwesen, den Vertrieb oder den Kundenservice hineingeschnuppert.\n  - Du bist sehr kommunikationsstark, gehst offen auf fremde Menschen zu und kannst begeistern.\n  - Du überzeugst durch Gewissenhaftigkeit, Zuverlässigkeit und eine lösungsorientierte Denkart.\n- Du verfügst über einen Führerschein (Klasse B).\n\n\n",
+  "arbeitszeitSchichtNachtWochenende": false,
+  "arbeitszeitTeilzeitAbend": true,
+  "arbeitszeitTeilzeitNachmittag": true,
+  "arbeitszeitTeilzeitVormittag": true,
+  "arbeitszeitTeilzeitFlexibel": false,
+  "arbeitszeitVollzeit": false,
+  "eintrittszeitraum": {
+    "von": "2026-10-18"
+  },
+  "verguetungsangabe": "KEINE_ANGABEN",
+  "vertragsdauer": "UNBEFRISTET",
+  "istGeringfuegigeBeschaeftigung": false,
+  "istBehinderungGefordert": false,
+  "stellenlokationen": [
+    {
+      "adresse": {
+        "plz": "64283",
+        "ort": "Darmstadt",
+        "region": "HESSEN",
+        "land": "DEUTSCHLAND"
+      },
+      "breite": 49.8707487,
+      "laenge": 8.6524602
+    }
+  ],
+  "homeofficemoeglich": false,
+  "istPrivateArbeitsvermittlung": false,
+  "istArbeitnehmerUeberlassung": false,
+  "veroeffentlichungszeitraum": {
+    "von": "2026-06-24"
+  },
+  "datumErsteVeroeffentlichung": "2026-06-24",
+  "aenderungsdatum": "2026-10-17T12:30:53.443",
+  "externeURL": "https://deutschland-stellenmarkt.de/job_show.php?id=bfa$bfa_11112-13279-1780510-0-S",
+  "istBetreut": false,
+  "hauptberuf": "Personaldienstleistungskaufmann/-frau",
+  "alternativBeruf1": "Vertriebsassistent/in",
+  "firma": "Randstad Deutschland GmbH & Co. KG",
+  "allianzpartnerUrl": "http://www.deutschland-stellenmarkt.de",
+  "allianzpartnerName": "Deutschland-Stellenmarkt.de HR4YOU",
+  "referenznummer": "11112-13279-1780510-0-S"
+}
