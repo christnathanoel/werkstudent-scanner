@@ -13,6 +13,8 @@ conn.execute("""
         url TEXT)
         """)
 for file in os.listdir("data/details"):
+    if not file.endswith(".json"):
+        continue
     with open (f"data/details/{file}", "r", encoding="utf-8") as f:
         data = json.load(f)
     refnr = data.get("referenznummer")
@@ -20,12 +22,18 @@ for file in os.listdir("data/details"):
     employer = data.get("firma")
     locations = []
     for location in data.get("stellenlokationen", []):
-        place = location["adresse"]["ort"]
+        place = location.get("adresse", {}).get("ort")
+        if place is None or place in locations:
+            continue
         locations.append(place)
-    city =  ", ".join(locations)
+    locations.sort()
+    city =  "; ".join(locations)
     date = data.get("datumErsteVeroeffentlichung")
     description = data.get("stellenangebotsBeschreibung")
-    url = data.get("externeURL")
-    conn.execute("INSERT OR IGNORE INTO jobs VALUES (?, ?, ?, ?, ?, ?, ?)", (refnr, title, employer, city, date, description, url))
+    url = data.get("externeURL") or f"https://www.arbeitsagentur.de/jobsuche/jobdetail/{refnr}" 
+    conn.execute("INSERT OR REPLACE INTO jobs VALUES (?, ?, ?, ?, ?, ?, ?)", (refnr, title, employer, city, date, description, url))
+print(conn.execute("SELECT COUNT(*) FROM jobs").fetchone()[0])
+for row in conn.execute("SELECT DISTINCT city FROM jobs").fetchall():
+    print(row[0])
 conn.commit()
 conn.close()
