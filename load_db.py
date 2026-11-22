@@ -18,7 +18,7 @@ for file in os.listdir("data/details"):
     with open (f"data/details/{file}", "r", encoding="utf-8") as f:
         data = json.load(f)
     refnr = data.get("referenznummer")
-    title = data.get("stellenangebotsTitel")
+    title = data.get("stellenangebotsTitel", "")
     employer = data.get("firma")
     locations = []
     for location in data.get("stellenlokationen", []):
@@ -31,7 +31,8 @@ for file in os.listdir("data/details"):
     date = data.get("datumErsteVeroeffentlichung")
     description = data.get("stellenangebotsBeschreibung")
     url = data.get("externeURL") or f"https://www.arbeitsagentur.de/jobsuche/jobdetail/{refnr}" 
-    conn.execute("INSERT OR REPLACE INTO jobs VALUES (?, ?, ?, ?, ?, ?, ?)", (refnr, title, employer, city, date, description, url))
+    if "werkstudent" in title.lower():
+        conn.execute("INSERT OR REPLACE INTO jobs VALUES (?, ?, ?, ?, ?, ?, ?)", (refnr, title, employer, city, date, description, url))
 print(conn.execute("SELECT COUNT(*) FROM jobs").fetchone()[0])
 for row in conn.execute("SELECT DISTINCT city FROM jobs").fetchall():
     print(row[0])
