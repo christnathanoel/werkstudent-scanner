@@ -33,8 +33,5 @@ for file in os.listdir("data/details"):
     url = data.get("externeURL") or f"https://www.arbeitsagentur.de/jobsuche/jobdetail/{refnr}" 
     if "werkstudent" in title.lower():
         conn.execute("INSERT OR REPLACE INTO jobs VALUES (?, ?, ?, ?, ?, ?, ?)", (refnr, title, employer, city, date, description, url))
-print(conn.execute("SELECT COUNT(*) FROM jobs").fetchone()[0])
-for row in conn.execute("SELECT DISTINCT city FROM jobs").fetchall():
-    print(row[0])
 conn.commit()
 conn.close()
