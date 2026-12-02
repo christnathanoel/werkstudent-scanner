@@ -1,10 +1,10 @@
 import requests
 import time
 import json
-def fetch_city(city):
+def fetch_city(query, city):
     url = "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v6/jobs"
     headers = {"X-API-Key" : "jobboerse-jobsuche"}
-    params = {"was" : "Werkstudent", "wo" : city , "umkreis" : "25", "angebotsart" : "1"}
+    params = {"was" : query, "wo" : city , "umkreis" : "50", "angebotsart" : "1"}
     all_jobs = []
     page = 1
     while True:
@@ -24,7 +24,9 @@ def save_json(data, path):
     with open (path, "w", encoding= "utf-8") as f:
         json.dump(data, f,  ensure_ascii= False, indent= 2)
 
+queries = ["Werkstudent", "Student", "Informatik", "Softwareentwicklung", "IT-Sicherheit", "Data", "KI"]
 cities = ["Darmstadt", "Frankfurt"]
-for city in cities:
-    jobs = fetch_city(city)
-    save_json(jobs, f"data/raw/{city.lower()}.json")
+for query in queries:
+    for city in cities:
+        jobs = fetch_city(query, city)
+        save_json(jobs, f"data/raw/{city.lower()}_{query.lower()}.json")
